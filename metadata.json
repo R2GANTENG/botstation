@@ -1,0 +1,6 @@
+{
+  "name": "BotStation",
+  "description": "Lightweight desktop VPS, SSH, PM2, Telegram bot, API, and SFTP management built with Rust, Tauri 2, and React.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
